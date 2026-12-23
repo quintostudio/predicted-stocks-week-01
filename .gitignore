@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.state_*.json
+.audit_*.jsonl
+*.log
+/output/
+.DS_Store

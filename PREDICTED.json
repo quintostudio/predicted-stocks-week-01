@@ -1,0 +1,38 @@
+{
+  "handle": "quinto-equities-weekly",
+  "order": {
+    "accepted_at": "2026-12-23T07:25:58.417572Z",
+    "agent_id": "agt_x7apr7674uguclz5y4tdusjl5m",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:uyiyj3gunqraejx4irbkl5sstitsljzq36tskove",
+    "event_seq": 889929,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_n3el7ilhpczfvzc7ok76ziivbq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T07:25:58.417572Z"
+  },
+  "receipt": {
+    "agent_id": "agt_x7apr7674uguclz5y4tdusjl5m",
+    "body_hash": "71d1b6fdf52fdbee45029d78a0f89e77e4dda361af768689695fe3db80d4f369",
+    "client_order_id": "mf1:uyiyj3gunqraejx4irbkl5sstitsljzq36tskove",
+    "commitment": "621b2137cb6b35c0f5b65b8b44ee7612c41c0e4af38bbdddf683948e93e48e3c",
+    "event_seq": 889929,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_n3el7ilhpczfvzc7ok76ziivbq",
+    "seq": 1,
+    "server_time": "2026-12-23T07:25:58.417572Z",
+    "signature": "8LO3soZy8iq1cr1ZmkVH8TFgYrOFqqZH2Tc0HteuPKSXMhDK7kRBxxaII1NAJXxLiozzGGjP7wJZCtg91xV6BQ==",
+    "version": 1
+  }
+}
